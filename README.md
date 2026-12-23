@@ -108,11 +108,3 @@ The analysis can help businesses:
 ## Conclusion
 
 This project demonstrates the practical application of SQL in e-commerce business analytics. It focuses on connecting technical database knowledge with business understanding to support effective decision-making.
-
-## Author
-
-**Sarthak Uniyal**
-
-MBA - Business Analytics | UPES
-
-Interests: Business Analytics, Data Analytics, SQL and Business Intelligence.
